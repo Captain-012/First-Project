@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Flutterwave</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8tTCpnEjz_hmB_MyT9bx4M-r-w78CS4ofeA&s"
+                alt="">
+        </div>
+        <div class="links">
+            <ul class="first-ul">
+
+                <li><a href="#">Enterprise</a></li>
+                <li><a href="#">SME</a></li>
+
+
+                <div class="third-link">
+                    <li class="third-li"><a href="#">Personal</a></li>
+                    <div class="third-drops">
+                        <ul>
+
+                            <li class="display: flex; align-items: center;"><a href="#">
+                                    <img class="img"
+                                        src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHZpZXdCb3g9IjAgMCA1MCA1MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBjbGFzcz0iaGRfX25hdl9fbGlua19faWNvbiI+PHBhdGggZD0iTTMzLjc0OTkgMEgxNi4yNUM3LjI3NTM3IDAgMCA3LjI3NTM3IDAgMTYuMjVWMzMuNzVDMCA0Mi43MjQ2IDcuMjc1MzcgNDkuOTk5OSAxNi4yNSA0OS45OTk5SDMzLjc0OTlDNDIuNzI0NiA0OS45OTk5IDUwIDQyLjcyNDYgNTAgMzMuNzVWMTYuMjVDNTAgNy4yNzUzNyA0Mi43MjQ2IDAgMzMuNzQ5OSAwWiIgZmlsbD0iI0Y5RURGMiI+PC9wYXRoPiA8cGF0aCBkPSJNMjUuMzYzIDE2Ljk2NzhDMzEuNjMzNiAxNS43OTcgMzYuMzE5NCAxMi43MTc1IDM1LjgyOSAxMC4wODc5QzM1LjMzODUgNy40NTgzOCAyOS44NTggNi4yNzU4OCAyMy41ODc0IDcuNDQ2NjdDMTcuMzE2OCA4LjYxNzQ2IDEyLjYzMSAxMS42OTcgMTMuMTIxNCAxNC4zMjY1QzEzLjYxMTkgMTYuOTU2MSAxOS4wOTI0IDE4LjEzODYgMjUuMzYzIDE2Ljk2NzhaIiBmaWxsPSIjRkY1ODA1Ij48L3BhdGg+IDxwYXRoIGQ9Ik0yOC4yNDM2IDM5LjUwODhDMzcuNjY4NCAzNS4xMTY0IDQzLjYyMTQgMjcuOTMxNCA0MS41Mzk5IDIzLjQ2MTZDMzkuNDU4NCAxOC45OTE3IDMwLjEzMDggMTguOTI5NiAyMC43MDYgMjMuMzIyMUMxMS4yODExIDI3LjcxNDYgNS4zMjgyIDM0Ljg5OTUgNy40MDk3IDM5LjM2OTRDOS40OTEyMSA0My44MzkyIDE4LjgxODggNDMuOTAxMyAyOC4yNDM2IDM5LjUwODhaIiBmaWxsPSIjMkEzMzYyIj48L3BhdGg+IDxwYXRoIGQ9Ik00MS43NzAyIDI2LjEwODJDNDMuMDgxNCAyMy4yNDI5IDM3Ljc0OTQgMTcuOTkwOSAyOS44NjA4IDE0LjM3NjlDMjEuOTcyMSAxMC43NjI4IDE0LjUxNDUgMTAuMTU2MyAxMy4yMDMzIDEzLjAyMTZDMTEuODkyMiAxNS44ODY5IDE3LjIyNDIgMjEuMTM4OCAyNS4xMTI4IDI0Ljc1MjlDMzMuMDAxNSAyOC4zNjcgNDAuNDU5MSAyOC45NzM1IDQxLjc3MDIgMjYuMTA4MloiIGZpbGw9IiNGRjlCMDAiPjwvcGF0aD4gPHBhdGggZD0iTTI4LjI0MzYgMzkuNTA4OEMzNy42Njg0IDM1LjExNjQgNDMuNjIxNCAyNy45MzE0IDQxLjUzOTkgMjMuNDYxNkMzOS40NTg0IDE4Ljk5MTcgMzAuMTMwOCAxOC45Mjk2IDIwLjcwNiAyMy4zMjIxQzExLjI4MTEgMjcuNzE0NiA1LjMyODIgMzQuODk5NSA3LjQwOTcgMzkuMzY5NEM5LjQ5MTIxIDQzLjgzOTIgMTguODE4OCA0My45MDEzIDI4LjI0MzYgMzkuNTA4OFoiIGZpbGw9IiNGNEFGQ0IiPjwvcGF0aD4gPHBhdGggZD0iTTQxLjc3MDIgMjYuMTA4MkM0My4wODE0IDIzLjI0MjkgMzcuNzQ5NCAxNy45OTA5IDI5Ljg2MDggMTQuMzc2OUMyMS45NzIxIDEwLjc2MjggMTQuNTE0NSAxMC4xNTYzIDEzLjIwMzMgMTMuMDIxNkMxMS44OTIyIDE1Ljg4NjkgMTcuMjI0MiAyMS4xMzg4IDI1LjExMjggMjQuNzUyOUMzMy4wMDE1IDI4LjM2NyA0MC40NTkxIDI4Ljk3MzUgNDEuNzcwMiAyNi4xMDgyWiIgZmlsbD0iIzAwOUE0NiI+PC9wYXRoPjwvc3ZnPg=="
+                                        width="50px" alt="">
+                                    <div>
+                                        <h3>Swap</h3> <br>
+                                        <p>Swap your Naira for Dollars, Euros and Pounds</p> <br>
+                                    </div>
+
+
+
+                                </a></li>
+
+
+
+
+                            <li style="display: flex; align-items: center;"><a href="#">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDIiIGhlaWdodD0iNDIiIHZpZXdCb3g9IjAgMCA0MiA0MiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBjbGFzcz0iaGRfX25hdl9fbGlua19faWNvbiI+PHBhdGggZD0iTTI4LjM2NTYgMC4wMTU3NDcxSDEzLjY2NTZDNi4xMjY5NCAwLjAxNTc0NzEgMC4wMTU2MjUgNi4xMjcwNiAwLjAxNTYyNSAxMy42NjU3VjI4LjM2NTdDMC4wMTU2MjUgMzUuOTA0NCA2LjEyNjk0IDQyLjAxNTcgMTMuNjY1NiA0Mi4wMTU3SDI4LjM2NTZDMzUuOTA0MyA0Mi4wMTU3IDQyLjAxNTYgMzUuOTA0NCA0Mi4wMTU2IDI4LjM2NTdWMTMuNjY1N0M0Mi4wMTU2IDYuMTI3MDYgMzUuOTA0MyAwLjAxNTc0NzEgMjguMzY1NiAwLjAxNTc0NzFaIiBmaWxsPSIjRTlFQUYzIj48L3BhdGg+IDxwYXRoIGQ9Ik0yMS4wMTU5IDI4LjQxODNDMjYuNTE2MiAyOC40MTgzIDMwLjk3NTEgMjMuOTU5MyAzMC45NzUxIDE4LjQ1OUMzMC45NzUxIDEyLjk1ODcgMjYuNTE2MiA4LjQ5OTc2IDIxLjAxNTkgOC40OTk3NkMxNS41MTU1IDguNDk5NzYgMTEuMDU2NiAxMi45NTg3IDExLjA1NjYgMTguNDU5QzExLjA1NjYgMjMuOTU5MyAxNS41MTU1IDI4LjQxODMgMjEuMDE1OSAyOC40MTgzWiIgZmlsbD0iIzJBMzc2MSI+PC9wYXRoPiA8cGF0aCBkPSJNMjIuNjAwNiAxOS41MDlMMjcuOTg3MSAzMS4wNTlDMjguMTI4OSAzMS4zNjgzIDI4LjE3NzMgMzEuNzEyMyAyOC4xMjY1IDMyLjA0ODdDMjguMDc1NiAzMi4zODUxIDI3LjkyNzcgMzIuNjk5NCAyNy43MDA5IDMyLjk1M0MyNy40NzQgMzMuMjA2NiAyNy4xNzgxIDMzLjM4ODUgMjYuODQ5NCAzMy40NzY0QzI2LjUyMDcgMzMuNTY0MiAyNi4xNzM1IDMzLjU1NDMgMjUuODUwNCAzMy40NDc3TDIxLjU3MTYgMzIuMDI1QzIxLjIxNTggMzEuOTA0MiAyMC44MzAxIDMxLjkwNDIgMjAuNDc0NCAzMi4wMjVMMTYuMTkwNCAzMy40NTNDMTUuODc4MyAzMy41NTY5IDE1LjU0MzMgMzMuNTcwNSAxNS4yMjM5IDMzLjQ5MjFDMTQuOTA0NSAzMy40MTM2IDE0LjYxMzggMzMuMjQ2NSAxNC4zODU0IDMzLjAwOThDMTQuMTU3IDMyLjc3MzIgMTQuMDAwMiAzMi40NzY3IDEzLjkzMzEgMzIuMTU0OEMxMy44NjYgMzEuODMyOCAxMy44OTE0IDMxLjQ5ODQgMTQuMDA2NCAzMS4xOTAyQzE0LjAxODQgMzEuMTQ0NSAxNC4wMzYgMzEuMTAwNCAxNC4wNTg5IDMxLjA1OUwxOS40MjQ0IDE5LjUwMzdDMTkuNTUxNiAxOS4yMjA5IDE5Ljc1MzkgMTguOTc4MyAyMC4wMDk0IDE4LjgwMjRDMjAuMjY0OSAxOC42MjY1IDIwLjU2MzcgMTguNTI0MSAyMC44NzM0IDE4LjUwNjJIMjAuOTk5NEMyMS4zMzU0IDE4LjQ5NzEgMjEuNjY2NiAxOC41ODc0IDIxLjk1MTUgMTguNzY1OEMyMi4yMzYzIDE4Ljk0NDIgMjIuNDYyMiAxOS4yMDI3IDIyLjYwMDYgMTkuNTA5VjE5LjUwOVoiIGZpbGw9IiNGMkFFQzkiPjwvcGF0aD4gPHBhdGggZD0iTTIxLjAwMDcgMjguNDE4M0MyMi43OTE2IDI4LjQyMTYgMjQuNTQ5OCAyNy45MzkgMjYuMDg4IDI3LjAyMThMMjIuNjAyIDE5LjUwOUMyMi40NjM1IDE5LjIwMjcgMjIuMjM3NyAxOC45NDQyIDIxLjk1MjggMTguNzY1OEMyMS42Njc5IDE4LjU4NzQgMjEuMzM2NyAxOC40OTcxIDIxLjAwMDcgMTguNTA2MkgyMC44OTU3QzIwLjU4MjQgMTguNTIwMyAyMC4yNzkxIDE4LjYyMSAyMC4wMTk2IDE4Ljc5NzFDMTkuNzYwMSAxOC45NzMyIDE5LjU1NDUgMTkuMjE3OCAxOS40MjU3IDE5LjUwMzhMMTUuOTA4MiAyNy4wMjE4QzE3LjQ0ODIgMjcuOTM5MiAxOS4yMDgyIDI4LjQyMTggMjEuMDAwNyAyOC40MTgzVjI4LjQxODNaIiBmaWxsPSIjRkY1ODA0Ij48L3BhdGg+IDxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfNTAzMV8yMTkwMiI+PHJlY3Qgd2lkdGg9IjQyIiBoZWlnaHQ9IjQyIiBmaWxsPSJ3aGl0ZSI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg=="
+                                        width="50px" alt="">
+                                    <div>
+                                        <h3>Send App</h3>
+                                        <p>Safely, quickly and conveniently send money to the people who matter most to
+                                            you.</p><br>
+                                    </div>
+
+                                </a></li>
+
+                            <li><a href="#">
+                                    <h3>Market</h3>
+                                    <p>Discover, shop and get your items delivered to you from your favourite online
+                                        businesses.</p> <br>
+                                </a></li>
+
+                            <li><a href="#">
+                                    <h3>Buy event tickets</h3>
+                                    <p>Conveniently find events you love and buy your tickets.</p> <br>
+                                </a></li>
+
+                            <li><a href="#">
+                                    <h3>Tuition</h3>
+                                    <p>Quick and easy tuition fee payments to African and international schools.</p>
+                                </a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="fourth-link">
+                    <li class="fourth-li"><a href="#">Resources</a></li>
+                    <div class="fourth-drops">
+                        <ul>
+                            <li><a href="#">Pricing</a></li> <br>
+                            <li><a href="#">Blog</a></li><br>
+                            <li><a href="#">Customer case studies</a></li><br>
+                            <li><a href="#">Integration</a></li><br>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="fifth-link">
+                    <li class="fifth-li"><a href="#">Developers</a></li>
+                    <div class="fifth-drops">
+                        <ul>
+                            <li><a href="#">API documentation</a></li> <br>
+                            <li><a href="#">API reference</a></li> <br>
+                            <li><a href="#">API status</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+
+
+
+
+
+
+                <div class="sixth-link">
+                    <li class="sixth-li"><a href="#">Company</a></li>
+                    <div class="sixth-drops">
+                        <ul>
+                            <li><a href="#">Career</a></li>
+                            <li><a href="#">Press</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </ul>
+        </div>
+        <div class="button">
+            <button>Sign In</button>
+        </div>
+
+        <div class="icon">
+            <i class="bi bi-list"></i>
+        </div>
+
+    </div>
+
+    <div class="hs">
+        <h1>Endless <br>possibilities</h1>
+        <h2>for all</h2>
+        <p>Empowering businesses of all sizes with seamless payment <br> solutions tailored for enterprises, startups,
+            and emerging <br> markets.</p>
+        <button class="btn">Create a free account</button>
+        <button class="btn2">Contact sales</button>
+    </div>
+
+    <div class="images">
+        <div class="img1">
+            <img src="https://rave-services.myflutterwave.com/v1/services/filestack/download/tijScS6SUSAi5ZTfIf9Q?resize=1&width=1200"
+                alt="">
+        </div>
+
+        <div class="img2">
+
+
+            <img src="https://rave-services.myflutterwave.com/v1/services/filestack/download/2kjHjZXJTXsrsN7v5m9S?resize=1&width=1100"
+                alt="">
+
+
+
+            <div class="text">
+                <p>Send money home to loved ones, sell online as a small business, process global payments as an
+                    enterprise, build financial products as a startup. With Flutterwave, the question isn't what's
+                    possible—it is: what isn't?</p>
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="icon2">
+        <p>We are trusted by leading businesses across different sectors</p>
+        <div class="img3">
+            <img src="https://flutterwave.com/images/company/uber.svg" width="200ppx" alt="">
+            <img src="https://flutterwave.com/images/company/mtn.svg" alt="">
+            <img src="https://flutterwave.com/images/company/chipper.svg" alt="">
+            <img src="https://flutterwave.com/images/company/piggyvest.svg" alt="">
+            <img src="https://flutterwave.com/images/company/wise.svg" alt="">
+            <img src="https://flutterwave.com/images/company/microsoft.svg" alt="">
+            <img src="https://flutterwave.com/images/company/air-peace.svg" alt="">
+
+        </div>
+
+    </div>
+
+    <div class="hero">
+        <h1>Endless payment <br> possibilities <span> for <br>enterprises</span>
+        </h1>
+    </div>
+
+    <div class="hero-text">
+
+        <div class="hero-txt">
+            <h3>
+                Online Checkout
+            </h3>
+            <p>Our online checkout features our <br> smart payment ordering system, <br>incredible speed, and beautiful
+                <br>
+                simplicity. It's designed to grow your <br> revenue and provide the best <br> payment experience to your
+                customers.
+            </p>
+            <button> Get Started</button>
+        </div>
+
+
+        <div>
+            <img src="https://flutterwave.com/images/sections/checkout.png" width="300px" height="700px" alt="">
+        </div>
+        <div class="hero-text3">
+            <h2> Accept Payments</h2>
+            <p> Easily receive money from anyone, <br> anywhere in the world via our <br> multitude of secure payment
+                <br> methods.
+            </p>
+            <a href="#">Learn More </a>
+
+
+
+            <h2>Transfers (Payout)</h2>
+            <p> Make single or bulk transfers to <br> bank accounts from your <br> Flutterwave dashboard.</p>
+            <a href="#">Learn More</a>
+        </div>
+    </div>
+
+    <div class="sea">
+        <h1>Endless payment <br> possibilities for every <br> <span> Small Business.
+            </span></h1>
+        <div class="wrap">
+            <div class="sea1">
+                <h2> Store</h2>
+                <p>Create a free ecommerce website and <br> start selling worldwide with just a few <br> clicks.</p>
+                <button>Start Selling</button>
+            </div>
+
+            <div class="sea2">
+                <img src="https://rave-services.myflutterwave.com/v1/services/filestack/download/rxRV1mtcSQCOVJJIXTMZ?resize=1&width=900"
+                    alt="">
+            </div>
+        </div>
+
+        <div class="sea3-wrap">
+            <div class="sea3">
+                <img src="https://rave-services.myflutterwave.com/v1/services/filestack/download/8mpDm9piSvCrCMbyKRf7?resize=1&width=700"
+                    alt="">
+                <p> A platform for you, whether you're a big business or a <span>solo artist </span></p>
+            </div>
+
+            <div class="sea4-wrap">
+
+
+                <div class="sea4">
+                    <h3>Invoices</h3>
+                    <p>Generate professional invoices for <br> your customers and get paid from <br> anywhere.
+                    </p>
+
+                    <a href="#">Get Started
+                        <i class="bi bi-chevron-right"></i>
+
+                    </a>
+                </div>
+
+                <div class="sea5">
+                    <h4> Payment links</h4>
+                    <p>Receive one-off or recurring payments <br> from anyone, anywhere, via your <br> unique payment
+                        link.
+                    </p>
+                    <a href="#">Learn More
+                        <i class="bi bi-chevron-right"></i>
+
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="hero">
+        <h1>Let's play to our strengths, shall we? You focus on bringing your amazing ideas to life and we focus on
+            providing all the <span style="color: #35a162;"> commerce tools</span> you need.</h1>
+            <button class="btn3"> 
+                Okay, let's go
+            </button>
+    </div>
+
+
+
+</body>
+
+</html>
